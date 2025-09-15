@@ -1,1 +1,2 @@
+Working on this project have allowed me to exercise the lessons i have taken so far on HTML basics. These lessons include adding images, creating ordered and unordered lists and inserting paragraphs and headings. Further more, I also worked with git and GitHub to finish the project. Finishing this project allowed me to distinguish which areas I am better at and which areas I need to work on. For me knowing when to commit and what commit messages to write was a bit challenging. So now i know i should practice and learn more regarding commits.
 # odin-recipes
